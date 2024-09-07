@@ -1,0 +1,181 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    scroll-behavior: smooth;
+    font-family: 'Poppins';
+}
+
+:root{
+    --bg-color: #131313;
+    --second-bg-color: #05204a;
+    --text-color: white;
+    --main-color: #5eb1bf;
+}
+
+body{
+    background: var(--bg-color);
+    color: var(--text-color);
+}
+
+.navbar__menu{
+    display:flex;
+    align-items:center;
+    word-wrap: break-word;
+    list-style: none;
+    text-align: center;
+    white-space: nowrap;
+    
+}
+
+.navbar__item{
+    height:80px;
+}
+
+.navbar__links{
+    color: var( --text-color);
+    display: flex;
+    align-items: center;
+    justify-content: left;
+    text-decoration: none;
+    padding: 0 8rem;
+    height: 100%;
+}
+
+.navbar__btn {
+    display: flex;
+    justify-content: center;
+    align-items:center;
+    padding: 1rem 5rem;
+    width: 100%;
+}
+
+.button {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    padding: 10px 8px;
+    height: 100%;
+    width: 100%;
+    border: none;
+    outline: none;
+    border-radius: 4px;
+    background: var(--main-color);
+    color: var( --text-color);
+}
+
+.button:hover {
+    background: #4837ff;
+    transition: all 0.3s ease;
+}
+
+.navbar__links:hover{
+    color: var(--main-color);
+    transition: all 0.3s ease;
+}
+
+
+.page_navbar {
+    background: var(--bg-color);
+    height: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.2rem;
+    position: sticky;
+    top: auto;
+    z-index: 90;
+} 
+
+
+.page_navbar__container{
+    display: flex;
+    justify-content: space-between;
+    height: 80px;
+    z-index: 1;
+    width: 100%;
+    max-width: 1300px;
+    margin: 0 auto;
+    padding: 0 50px; 
+}
+
+.page_navbar__links{
+    color: var( --text-color);
+    display: flex;
+    align-items: center;
+    justify-content: left;
+    text-decoration: none;
+    padding: 0 6rem;
+    height: 100%;
+}
+
+.page_navbar__links:hover{
+    color: var(--main-color);
+    transition: all 0.3s ease;
+}
+
+h2 {
+    font-weight: bold;
+    font-size: 2rem;
+  }
+  p {
+    font-size: 1.5rem;
+    font-weight: normal;
+    font-family: 'Pixelify Sans';
+  }
+.postcard, .postcard__item{
+  list-style:none;
+}
+.postcard, .postcard__item{
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+.postcard .postcard__item a{
+  text-decoration:none;
+  color:  var(--text-color);
+  background: var(--second-bg-color);
+  display:block;
+  height:10em;
+  width:10em;
+  padding:1em;
+  box-shadow: 5px 5px 5px 5px var(--main-color);
+  /* transform: rotate(-6deg); */
+  transition: transform .15s linear;
+}
+.postcard .postcard__item{
+  margin:1em;
+}
+
+.postcard .postcard__item:first-child a{
+    transform:rotate(1deg);
+    position:relative;
+    top:5px;
+  }
+.postcard .postcard__item:nth-child(even) a{
+  transform:rotate(4deg);
+  position:relative;
+  top:5px;
+}
+.postcard .postcard__item:nth-child(3n) a{
+  transform:rotate(-3deg);
+  position:relative;
+  top:-5px;
+}
+.postcard .postcard__item:nth-child(5n) a{
+  transform:rotate(5deg);
+  position:relative;
+  top:-10px;
+}
+.postcard .postcard__item:last-child a{
+    transform:rotate(2deg);
+    position:relative;
+    top:5px;
+  }
+.postcard .postcard__item a:hover,.postcard .postcard__item a:focus{
+  box-shadow:10px 10px 7px rgba(108, 140, 158, 0.781);
+  transform: scale(1.25);
+  position:relative;
+  z-index:5;
+}
